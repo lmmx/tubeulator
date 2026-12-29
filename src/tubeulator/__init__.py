@@ -55,7 +55,7 @@ def to_pandas(response: BaseModel | Iterable[BaseModel]) -> DataFrame:
         if exc.name != "pandas":
             raise
         raise ImportError(
-            "Install pandas with 'pip install pandas' to use to_pandas."
+            "Install pandas with 'pip install pandas' to use to_pandas.",
         ) from exc
 
     models = [response] if isinstance(response, BaseModel) else response
